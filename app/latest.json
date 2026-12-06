@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.5.0",
- "notes": "Leib Studio 0.5.0: especialistas (veterinária com base de conhecimento e fontes, criação de jogos com Godot 4/Unity/Three.js/Pygame), modelo próprio por especialista no Model Hub, revisão das respostas no nível avançado, correção automática de código Godot 3 para Godot 4, conversas longas mais rápidas (cache de contexto).",
+ "version": "0.5.1",
+ "notes": "Site conversando, código que não corta (continua sozinho e confere), criar e hospedar junto, TikTok como último recurso.",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.5.0/leib-studio-0.5.0.zip",
-  "size": 96031201,
-  "sha256": "1db285f513e58d13f1a227009d58cf5e25fa39b97bbc08c9581992e9fdbd72f0"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.5.1/leib-studio-0.5.1.zip",
+  "size": 96053158,
+  "sha256": "51c1a51e769adf363c2e9f6b31014ee927a6a1c68fc1688665c9ab7d18340ab6"
  }
 }
