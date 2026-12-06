@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.5.1",
- "notes": "Site conversando, código que não corta (continua sozinho e confere), criar e hospedar junto, TikTok como último recurso.",
+ "version": "0.5.2",
+ "notes": "Conversa de site corrigida; Painel e Meus Computadores no menu do usuario; caixas de confirmacao do Leib; aviso de atualizacao; segundo plano e notificacoes do Windows.",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.5.1/leib-studio-0.5.1.zip",
-  "size": 96053158,
-  "sha256": "51c1a51e769adf363c2e9f6b31014ee927a6a1c68fc1688665c9ab7d18340ab6"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.5.2/leib-studio-0.5.2.zip",
+  "size": 96077174,
+  "sha256": "e0dd369658a2fc616d2ccffe3466086e2da88e50433a2c4c6b6672489a284961"
  }
 }
