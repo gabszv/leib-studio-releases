@@ -1,8 +1,8 @@
 {
  "email_salt": "76b6aa4e427fac28ae31fb9b2900eb64",
  "format": "leib-acessos/1",
- "issued_at": "2026-12-06T16:05:25.600855+00:00",
- "serial": 2,
+ "issued_at": "2026-12-06T23:32:41.751536+00:00",
+ "serial": 3,
  "users": [
   {
    "email_hash": "ced2ab1f3b07acb606360df4b9dbbdcfc28e167dfa974a839c32b368889cf42b",
@@ -18,6 +18,23 @@
     "p": 1,
     "r": 8,
     "salt": "dc9570896e00a4c36f90f23411894a7c"
+   },
+   "valid_until": null
+  },
+  {
+   "email_hash": "b91c48508c95ddd6bec5c57ae71612ff6328364a744e0164b8986a7b14532fdd",
+   "id": "u_fbc2e0ea0df1",
+   "issue": "3f680c6394904178",
+   "role": "user",
+   "status": "active",
+   "temp": {
+    "expires_at": "2026-12-09T23:32:36.057910+00:00",
+    "hash": "c59aaa4d76f90c9afb3316336b90a5eb091bd5f56d63ed22d3d76b8a9f5ca5dc",
+    "issue": "3f680c6394904178",
+    "n": 32768,
+    "p": 1,
+    "r": 8,
+    "salt": "e2a104aa3687fbe2501ec6022b49908c"
    },
    "valid_until": null
   }
