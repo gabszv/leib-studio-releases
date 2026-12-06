@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.4.1",
- "notes": "Leib Studio 0.4.1: convite por email no app (Admin > Acessos); adicionar modelo por busca, link ou arquivo; app todo responsivo; hospedar sites pelo chat (hospeda esse site); especialista de código opcional (Qwen 2.5 Coder 7B); GitHub removido do app.",
+ "version": "0.5.0",
+ "notes": "Leib Studio 0.5.0: especialistas (veterinária com base de conhecimento e fontes, criação de jogos com Godot 4/Unity/Three.js/Pygame), modelo próprio por especialista no Model Hub, revisão das respostas no nível avançado, correção automática de código Godot 3 para Godot 4, conversas longas mais rápidas (cache de contexto).",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.4.1/leib-studio-0.4.1.zip",
-  "size": 96013177,
-  "sha256": "42bfa651da7c7f21ff1b5a93e559fd443c626348943eaadac9e8face310d4a25"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.5.0/leib-studio-0.5.0.zip",
+  "size": 96031201,
+  "sha256": "1db285f513e58d13f1a227009d58cf5e25fa39b97bbc08c9581992e9fdbd72f0"
  }
 }
