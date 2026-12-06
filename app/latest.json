@@ -1,0 +1,10 @@
+{
+ "format": "leib-app/1",
+ "version": "0.4.0",
+ "notes": "",
+ "package": {
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.4.0/leib-studio-0.4.0.zip",
+  "size": 95990471,
+  "sha256": "e245a0d08d9412a4ba4e4b81441ac84453b6b00d70c802084a9b6b6707b90364"
+ }
+}
