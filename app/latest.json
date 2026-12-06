@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.4.0",
- "notes": "",
+ "version": "0.4.1",
+ "notes": "Leib Studio 0.4.1: convite por email no app (Admin > Acessos); adicionar modelo por busca, link ou arquivo; app todo responsivo; hospedar sites pelo chat (hospeda esse site); especialista de código opcional (Qwen 2.5 Coder 7B); GitHub removido do app.",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.4.0/leib-studio-0.4.0.zip",
-  "size": 95990471,
-  "sha256": "e245a0d08d9412a4ba4e4b81441ac84453b6b00d70c802084a9b6b6707b90364"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.4.1/leib-studio-0.4.1.zip",
+  "size": 96013177,
+  "sha256": "42bfa651da7c7f21ff1b5a93e559fd443c626348943eaadac9e8face310d4a25"
  }
 }
