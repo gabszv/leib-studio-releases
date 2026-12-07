@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.7.3",
- "notes": "Um lugar só para atualizar (menu do usuário e aviso), a janela confere a versão na hora e o aviso de versão nova aparece em até 30 minutos.",
+ "version": "0.7.4",
+ "notes": "IA parada quando você não está usando (nada pesa o PC), selo IA parada/ativa, um só botão de IA na caixa de mensagem, visual mais fino, barra de cima limpa na cor do app e o mascote novo nas telas.",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.3/leib-studio-0.7.3.zip",
-  "size": 175830805,
-  "sha256": "517b7966b9ddee1d9b7141bdb66cb822ed56907085c882ff7cae805ffd97ccf7"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.4/leib-studio-0.7.4.zip",
+  "size": 175871589,
+  "sha256": "6507ed67122671504487727eaccaa31f0e5b797ad84de055280f45a46c538895"
  }
 }
