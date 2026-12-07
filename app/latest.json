@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.7.2",
- "notes": "Transcrição funcionando no app (ditado e conversa por voz), caixa de mensagem nova com menu +, IA em uso com troca manual (Automático/Manual), mascote no ícone e barra de cima na cor do app.",
+ "version": "0.7.3",
+ "notes": "Um lugar só para atualizar (menu do usuário e aviso), a janela confere a versão na hora e o aviso de versão nova aparece em até 30 minutos.",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.2/leib-studio-0.7.2.zip",
-  "size": 175829960,
-  "sha256": "d5598bb371a41ca404d680c9ee6cde759ac470ad848e86e7f26f1b7547fbe7a3"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.3/leib-studio-0.7.3.zip",
+  "size": 175830805,
+  "sha256": "517b7966b9ddee1d9b7141bdb66cb822ed56907085c882ff7cae805ffd97ccf7"
  }
 }
