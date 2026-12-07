@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.7.1",
- "notes": "Conversa que entende pedidos (\"tem como ligar o microfone?\"), consumo do PC na tela, ditado, convite pelo email, painel mais limpo, mais humor, cérebro Qwen 3.5 9B quando instalado e correção da regra de três.",
+ "version": "0.7.2",
+ "notes": "Transcrição funcionando no app (ditado e conversa por voz), caixa de mensagem nova com menu +, IA em uso com troca manual (Automático/Manual), mascote no ícone e barra de cima na cor do app.",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.1/leib-studio-0.7.1.zip",
-  "size": 96148302,
-  "sha256": "8a342f3f7f90e16109f4af276d94af591e2949d75a10c78f89711352d9e70464"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.2/leib-studio-0.7.2.zip",
+  "size": 175829960,
+  "sha256": "d5598bb371a41ca404d680c9ee6cde759ac470ad848e86e7f26f1b7547fbe7a3"
  }
 }
