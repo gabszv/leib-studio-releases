@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.7.4",
- "notes": "IA parada quando você não está usando (nada pesa o PC), selo IA parada/ativa, um só botão de IA na caixa de mensagem, visual mais fino, barra de cima limpa na cor do app e o mascote novo nas telas.",
+ "version": "0.7.5",
+ "notes": "Convite por email novo (banner, cores, prazo e passos) e troca de senha nas Configurações funcionando para contas convidadas.",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.4/leib-studio-0.7.4.zip",
-  "size": 175871589,
-  "sha256": "6507ed67122671504487727eaccaa31f0e5b797ad84de055280f45a46c538895"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.5/leib-studio-0.7.5.zip",
+  "size": 175932194,
+  "sha256": "0471ae5fe34117c84ad9f424c33314ab136417f850d33613b6c94d4964a7224d"
  }
 }
