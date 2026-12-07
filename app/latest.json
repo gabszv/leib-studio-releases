@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.5.2",
- "notes": "Conversa de site corrigida; Painel e Meus Computadores no menu do usuario; caixas de confirmacao do Leib; aviso de atualizacao; segundo plano e notificacoes do Windows.",
+ "version": "0.6.0",
+ "notes": "Leib Builder (testa e corrige os projetos sozinho) e nomes Leib Engine / Leib Reserva.",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.5.2/leib-studio-0.5.2.zip",
-  "size": 96077174,
-  "sha256": "e0dd369658a2fc616d2ccffe3466086e2da88e50433a2c4c6b6672489a284961"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.6.0/leib-studio-0.6.0.zip",
+  "size": 96108631,
+  "sha256": "2e2ab3a8f1c1de302ed25a8674bfd5ed0973321611d3ded01a04e6313997d176"
  }
 }
