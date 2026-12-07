@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.6.0",
- "notes": "Leib Builder (testa e corrige os projetos sozinho) e nomes Leib Engine / Leib Reserva.",
+ "version": "0.7.0",
+ "notes": "Leib Hosting: painel de hospedagem com visitas, monitoramento, ligar sozinho e domínio próprio. Agora qualquer pessoa atualiza o próprio Leib.",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.6.0/leib-studio-0.6.0.zip",
-  "size": 96108631,
-  "sha256": "2e2ab3a8f1c1de302ed25a8674bfd5ed0973321611d3ded01a04e6313997d176"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.0/leib-studio-0.7.0.zip",
+  "size": 96129082,
+  "sha256": "a971d6224dc57d160397b60da0beb3b561b5b5cbe7fea1b59ad786c63e262c1a"
  }
 }
