@@ -1,10 +1,10 @@
 {
  "format": "leib-app/1",
- "version": "0.7.0",
- "notes": "Leib Hosting: painel de hospedagem com visitas, monitoramento, ligar sozinho e domínio próprio. Agora qualquer pessoa atualiza o próprio Leib.",
+ "version": "0.7.1",
+ "notes": "Conversa que entende pedidos (\"tem como ligar o microfone?\"), consumo do PC na tela, ditado, convite pelo email, painel mais limpo, mais humor, cérebro Qwen 3.5 9B quando instalado e correção da regra de três.",
  "package": {
-  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.0/leib-studio-0.7.0.zip",
-  "size": 96129082,
-  "sha256": "a971d6224dc57d160397b60da0beb3b561b5b5cbe7fea1b59ad786c63e262c1a"
+  "url": "https://github.com/gabszv/leib-studio-releases/releases/download/v0.7.1/leib-studio-0.7.1.zip",
+  "size": 96148302,
+  "sha256": "8a342f3f7f90e16109f4af276d94af591e2949d75a10c78f89711352d9e70464"
  }
 }
